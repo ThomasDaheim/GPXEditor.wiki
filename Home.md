@@ -14,5 +14,5 @@ I did do a lot of things with [GPS-Track-Analyse.NET](http://www.gps-track-analy
 
 See this wiki for help on individual functionality.
 
-* Batch: [https://github.com/ThomasDaheim/GPXEditor/wiki/Batch-processing-via-command-line](https://github.com/ThomasDaheim/GPXEditor/wiki/Batch-processing-via-command-line)
-* UI: [https://github.com/ThomasDaheim/GPXEditor/wiki/UI-Overview](https://github.com/ThomasDaheim/GPXEditor/wiki/UI-Overview)
+* [Batch](https://github.com/ThomasDaheim/GPXEditor/wiki/Batch-processing-via-command-line)
+* [UI](https://github.com/ThomasDaheim/GPXEditor/wiki/UI-Overview)
