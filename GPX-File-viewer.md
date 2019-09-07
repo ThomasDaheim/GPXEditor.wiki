@@ -1,0 +1,31 @@
+The file viewer shows everything except the actual waypoints. It also allows for various manipulations of the gpx file / track / tracksegment / route through context sensitive menu:
+
+* Add track / tracksegment / route
+* Rename / Save / Save as / Close (file)
+* Show with SRTM (file)
+* Delete / Delete attributes (track / tracksegment / route)
+* Invert / Convert trak <-> route (track / tracksegment / route)
+* Export as kml / cvs
+* Expand / Collapse all
+
+![](https://www.feuster.com/thomas/GPXEditor/GPXFile_1.jpg)
+
+Whenever selecting a track / tracksegment / route it is shown in the map view.
+
+Multiple select ith drag & drop are supported as well. This is also possible between different gpx files.
+
+The following data is shown for each item:
+
+* ID: File or T/S/R plus number for tracks / tracksegments / routes
+* Type: File / Track / Sgmnt/ Route per item
+* Name: Name of item
+* Start: Start time or "---"
+* Duration: Overall duration or "---"
+* Length: Length in km
+* Speed: Speed in km/h
+* +dH: Total height uphill in m
+* -dH: Total height downhill in m
+* Items: No. of items below this one
+* Ext.: Icon to indicate that extension data is available, shown as tooltip
+
+Via the "+" column header columns can be selected or de-selected. Also, sorting per column is supported.
