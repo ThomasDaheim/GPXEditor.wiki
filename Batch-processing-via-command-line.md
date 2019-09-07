@@ -1,6 +1,6 @@
 GPXEditor can be called for batch processing as follows:
 
-> GPXEditor.jar [options] --gpxFiles gpx files
+> GPXEditor.jar [options] --gpxFiles a list of files / can contain wildcards
 
 If you only specify `--gpxFiles`: all files will be opened in the editor
 
