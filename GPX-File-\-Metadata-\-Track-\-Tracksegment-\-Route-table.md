@@ -29,3 +29,14 @@ The following data is shown for each item:
 * Ext.: Icon to indicate that extension data is available, shown as tooltip
 
 Via the "+" column header columns can be selected or de-selected. Also, sorting per column is supported.
+
+Support key combinations:
+
+* CNTRL + C: select items
+* CNTRL + X: select & delete items
+* SHIFT + DEL: select & delete items
+* DEL: delete items
+* CNTRL + V: insert clipboard above current position
+* INSERT: insert clipboard above current position
+* SHIFT + CNTRL + V: insert clipboard below current position
+* SHIFT + INSERT: insert clipboard below current position
