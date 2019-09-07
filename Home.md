@@ -9,3 +9,7 @@ I like to plan my trips in advance on my PC! And I'm using my Garmin device and 
 ## What else is out there?
 
 I did do a lot of things with [GPS-Track-Analyse.NET](http://www.gps-track-analyse.de/) but that has been de-continued. But Google will provide a lot of results for you. From own use I can recommend [GPS Visualizer](https://www.gpsvisualizer.com/) to help with various tasks like converting, showing tracks, ...
+
+## Help on GPXEditor
+
+See this wiki for help on individual functionality.
