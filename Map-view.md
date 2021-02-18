@@ -12,6 +12,8 @@ Whenever an item is selected in the left side ([file viewer](https://github.com/
 * increase / decrease zoom level
 * re-center map to show selected item
 
+![](https://www.feuster.com/thomas/GPXEditor/GPXMap_2.jpg)
+
 Via context menu additional functionality is available:
 
 * Add wayoint at this position
