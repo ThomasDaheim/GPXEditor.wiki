@@ -12,7 +12,7 @@ The file viewer shows everything except the actual waypoints. It also allows for
 
 Whenever selecting a track / tracksegment / route it is shown in the map view.
 
-Multiple select ith drag & drop are supported as well. This is also possible between different gpx files.
+Multiple select with drag & drop is supported as well. This is also possible between different gpx files.
 
 The following data is shown for each item:
 
