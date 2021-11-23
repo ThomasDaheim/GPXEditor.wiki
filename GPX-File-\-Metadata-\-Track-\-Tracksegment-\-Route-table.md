@@ -4,7 +4,7 @@ The file viewer shows everything except the actual waypoints. It also allows for
 * Rename / Save / Save as / Close (file)
 * Show with SRTM (file)
 * Delete / Delete attributes (track / tracksegment / route)
-* Invert / Convert trak <-> route (track / tracksegment / route)
+* Invert / Convert track <-> route (track / tracksegment / route)
 * Export as kml / cvs
 * Expand / Collapse all
 
