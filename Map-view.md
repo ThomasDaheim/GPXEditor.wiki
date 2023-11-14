@@ -18,7 +18,10 @@ Via context menu additional functionality is available:
 
 * Add wayoint at this position
 * Add route at this position
-* Search for special items ( search results can be converted to waypoints via context menu)
+* Search for special items (search results can be converted to waypoints via context menu)
+* Goto coordinate: New dialog to enter lat / lon is shown
+* Show Horizon: Show 3d view of the horizon as would be seen from current location
+* Show Sunrise/Sunset: Add lines to locations where actual sunrise / sunset (taking into account the horizon) would be seen from current location
 
 Additional actions:
 
