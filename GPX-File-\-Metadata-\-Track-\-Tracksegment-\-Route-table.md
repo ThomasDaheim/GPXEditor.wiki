@@ -4,9 +4,9 @@ The file viewer shows everything except the actual waypoints. It also allows for
 * Rename / Save / Save as / Close (file)
 * Delete / Delete attributes (track / tracksegment / route)
 * Invert / Convert track <-> route (track / tracksegment / route)
-* Linestyle (track / route)
-* Playback (track / tracksegment)
-* Show with SRTM (file)
+* Linestyle (track / route): Opens new dialog to edit all gpx linestyle elements
+* Playback (track / tracksegment): Show the track/tracksegment on the map and allows for a playback based on the date time stamps of the waypoints
+* Show with SRTM: Opens the SRTM 3d viewer and show the lineitem with the surrounding SRTM data
 * Export
 * Expand / Collapse all
 
