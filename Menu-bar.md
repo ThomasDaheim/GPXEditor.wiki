@@ -44,7 +44,6 @@ Access to functions around elevation data:
 * Assign Elevation: Assign (missing) elevation values to waypoints using algorithm & data selected in [Preferences](https://github.com/ThomasDaheim/GPXEditor/wiki/Preferences)
 * Elevation for Coordinate
 * Show SRTM data: Show SRTM data in a 3d viewer
-* Show SRTM data: Show SRTM data in a 3d viewer
 * Download SRTM data: Open two websites where SRTM data can be downloaded freely: [ESA data](https://step.esa.int/auxdata/dem/SRTMGL1/) and [ViewFinder](http://viewfinderpanoramas.org/dem3.html)
 * Show Horizon: Open view that shows how the horizon looks like from the current center of the map
 
