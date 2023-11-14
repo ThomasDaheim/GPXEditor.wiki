@@ -2,10 +2,12 @@ The file viewer shows everything except the actual waypoints. It also allows for
 
 * Add track / tracksegment / route
 * Rename / Save / Save as / Close (file)
-* Show with SRTM (file)
 * Delete / Delete attributes (track / tracksegment / route)
 * Invert / Convert track <-> route (track / tracksegment / route)
-* Export as kml / cvs
+* Linestyle (track / route)
+* Playback (track / tracksegment)
+* Show with SRTM (file)
+* Export
 * Expand / Collapse all
 
 ![](https://www.feuster.com/thomas/GPXEditor/GPXFile_1.jpg)
