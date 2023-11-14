@@ -1,11 +1,18 @@
 The waypoint table allows for the manipulation of waypoints through context sensitive menu:
 
-* Select highlighted: Select waypoints that have been highlighted by algorithms (e.g. "Fix tracks")
-* Invert selection: Does what it says
-* Delete selected: Does what it says
-* Delete attributes: Delete date / name / extension of selected waypoints
+* Selected
+  * Invert: Does what it says
+  * Delete: Does what it says
+  * Replace by center: Find center of selected waypoints and replace all of them with new waypoint in center (useful for e.g. longer breaks that only need on waypoint in the track)
+  * Delete attributes: Delete date / name / extension of selected waypoints
+  * Interpolate attributes: Calculate date for range using first and last date values
+* Highlighted
+  * Select
+  * Next / Prev
 * Insert above / below: insert waypoints from clipboard
 * Split below: split into two track segments / routes
+* Edit properties: New dialogue to edit all waypoint gpx properties (single or multiple)
+* Show with SRTM: 
 
 ![](https://www.feuster.com/thomas/GPXEditor/GPXWaypoint_1.jpg)
 
