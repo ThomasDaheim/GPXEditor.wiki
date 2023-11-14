@@ -31,10 +31,11 @@ and to a Statistics page showing various averages and extreme values for the sel
 
 Access to a number of algorithms that can manipulate a GPF file or item:
 
-* Check track: Find "specialties" of Garmin GPX measuring (e.g. large jumps at the beginning of a file due to incorrect start point determination)
-* Fix track: Remove those "specialties"
-* Stationaries: Find blocks of GPX points without major change in location (e.g. due to a lunch break) and optionally replace them by a single center point
+* Fix Garmin Crap: Find and remove "specialties" of Garmin GPX measuring (e.g. large jumps at the beginning of a file due to incorrect start point determination)
 * Reduce using the algorithm selected in [Preferences](https://github.com/ThomasDaheim/GPXEditor/wiki/Preferences)
+* Smooth using the algorithm selected in [Preferences](https://github.com/ThomasDaheim/GPXEditor/wiki/Preferences)
+* Stationaries: Find blocks of GPX points without major change in location (e.g. due to a lunch break) and optionally replace them by a single center point
+* Match to path: Use the MapBox matching services to snap points on neighboring streets [](https://docs.mapbox.com/help/glossary/map-matching-api/)
 
 # Elevation
 
@@ -43,6 +44,9 @@ Access to functions around elevation data:
 * Assign Elevation: Assign (missing) elevation values to waypoints using algorithm & data selected in [Preferences](https://github.com/ThomasDaheim/GPXEditor/wiki/Preferences)
 * Elevation for Coordinate
 * Show SRTM data: Show SRTM data in a 3d viewer
+* Show SRTM data: Show SRTM data in a 3d viewer
+* Download SRTM data: Open two websites where SRTM data can be downloaded freely ([](https://step.esa.int/auxdata/dem/SRTMGL1/) and [](http://viewfinderpanoramas.org/dem3.html))
+* Show Horizon: Open view that shows how the horizon looks like from the current center of the map
 
 # Map
 
